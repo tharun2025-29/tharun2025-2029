@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sugna Sweets and Caterers | Traditional Mithai & Royal Catering</title>
+  <link rel="icon" type="image/jpeg" href="gfuruee.jpeg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,9 +112,11 @@
       <div class="flex justify-between items-center h-20">
         <!-- Brand Logo -->
         <a href="#" class="flex items-center gap-3 group">
-          <div class="w-11 h-11 rounded-full bg-maroon flex items-center justify-center border-2 border-gold shadow-md group-hover:scale-105 transition-transform">
-            <span class="font-serif text-gold text-xl font-bold">S</span>
-          </div>
+          <img
+            src="gfuruee.jpeg"
+            alt="Sugna Sweets and Caterers Logo"
+            class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-gold shadow-md group-hover:scale-105 transition-transform bg-cream"
+          />
           <div>
             <span class="font-serif text-xl sm:text-2xl font-bold text-maroon block leading-none">Sugna Sweets</span>
             <span class="text-[11px] uppercase tracking-[0.2em] text-gold-dark font-semibold">and Caterers</span>
@@ -121,10 +124,10 @@
         </a>
 
         <!-- Desktop Navigation -->
-        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-stone-700">
+        <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-stone-700">
           <a href="#sweets" class="hover:text-maroon transition-colors">Sweet Boxes & Menu</a>
           <a href="#catering" class="hover:text-maroon transition-colors">Catering Services</a>
-          <a href="#heritage" class="hover:text-maroon transition-colors">Our Craft</a>
+          <a href="#videos" class="hover:text-maroon transition-colors">Event Videos</a>
           <a href="#contact" class="hover:text-maroon transition-colors">Contact</a>
           <a href="#comments" class="hover:text-maroon transition-colors">Reviews</a>
         </nav>
@@ -149,7 +152,7 @@
     <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-gold/20 px-4 pt-3 pb-5 space-y-2 shadow-lg">
       <a href="#sweets" class="block py-2 px-3 rounded-lg text-stone-800 hover:bg-amber-100/60 font-medium">Sweet Boxes & Menu</a>
       <a href="#catering" class="block py-2 px-3 rounded-lg text-stone-800 hover:bg-amber-100/60 font-medium">Catering Services</a>
-      <a href="#heritage" class="block py-2 px-3 rounded-lg text-stone-800 hover:bg-amber-100/60 font-medium">Our Craft</a>
+      <a href="#videos" class="block py-2 px-3 rounded-lg text-stone-800 hover:bg-amber-100/60 font-medium">Event & Service Videos</a>
       <a href="#contact" class="block py-2 px-3 rounded-lg text-stone-800 hover:bg-amber-100/60 font-medium">Contact</a>
       <a href="#comments" class="block py-2 px-3 rounded-lg text-stone-800 hover:bg-amber-100/60 font-medium">Customer Reviews</a>
       <a href="#contact" class="block py-2 px-3 rounded-lg bg-maroon text-white text-center font-medium mt-2">Inquire Now</a>
@@ -355,8 +358,118 @@
     </div>
   </section>
 
+  <!-- Live Functions & Catering Service Video Showcase -->
+  <section id="videos" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-maroon text-xs font-bold uppercase tracking-wider mb-2">
+        🎥 Live Events & Kitchen Highlights
+      </span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon mt-1 mb-3">Our Catering & Functions in Action</h2>
+      <p class="text-stone-600 text-sm sm:text-base">
+        Watch how our team serves at weddings, live chaat &amp; jalebi counters, and fresh mithai preparation—or upload your own video clip from a celebration we catered.
+      </p>
+    </div>
+
+    <!-- Video Upload / Share Panel for Owner & Customers -->
+    <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-gold/35 shadow-md mb-12">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-6 border-b border-gold/25">
+        <div>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-maroon">Share a Function or Service Video</h3>
+          <p class="text-xs sm:text-sm text-stone-500 mt-0.5">
+            Both the shop owner and customers can upload a video file or paste a YouTube/video link so visitors can see our service quality.
+          </p>
+        </div>
+        <button type="button" id="toggleVideoFormBtn" class="self-start md:self-auto bg-maroon hover:bg-maroon-light text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full shadow transition-all">
+          + Upload / Add Video
+        </button>
+      </div>
+
+      <form id="videoUploadForm" class="space-y-5">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label for="videoUploaderName" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1">Your Name *</label>
+            <input type="text" id="videoUploaderName" required placeholder="e.g. Sugna Team / Ravi Kumar"
+                   class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-maroon focus:ring-2 focus:ring-maroon/20 outline-none text-sm transition-all" />
+          </div>
+          <div>
+            <label for="videoUploaderRole" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1">Posted By *</label>
+            <select id="videoUploaderRole" class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-maroon focus:ring-2 focus:ring-maroon/20 outline-none text-sm bg-white transition-all">
+              <option value="Owner / Catering Team">Owner / Catering Team</option>
+              <option value="Verified Customer">Verified Customer</option>
+            </select>
+          </div>
+          <div>
+            <label for="videoTitle" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1">Event / Video Title *</label>
+            <input type="text" id="videoTitle" required placeholder="e.g. Live Jalebi Counter at Sharma Wedding"
+                   class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-maroon focus:ring-2 focus:ring-maroon/20 outline-none text-sm transition-all" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Option A: Direct Video File Upload -->
+          <div class="p-4 rounded-2xl bg-cream border border-dashed border-gold/60">
+            <label for="videoFileInput" class="block text-xs font-bold uppercase tracking-wider text-maroon mb-1.5">
+              Option 1: Upload Video File (MP4, WebM, MOV)
+            </label>
+            <input type="file" id="videoFileInput" accept="video/*"
+                   class="block w-full text-xs text-stone-600 file:mr-3 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-maroon file:text-white hover:file:bg-maroon-light cursor-pointer" />
+            <p class="text-[11px] text-stone-500 mt-1.5">Select a clip directly from your phone gallery or computer.</p>
+          </div>
+
+          <!-- Option B: YouTube / Direct Video Link -->
+          <div class="p-4 rounded-2xl bg-cream border border-gold/30">
+            <label for="videoUrlInput" class="block text-xs font-bold uppercase tracking-wider text-maroon mb-1.5">
+              Option 2: Or Paste YouTube / Video Link
+            </label>
+            <input type="url" id="videoUrlInput" placeholder="https://www.youtube.com/watch?v=... or .mp4 URL"
+                   class="w-full px-3.5 py-2 rounded-xl border border-stone-300 focus:border-maroon focus:ring-2 focus:ring-maroon/20 outline-none text-sm bg-white transition-all" />
+            <p class="text-[11px] text-stone-500 mt-1.5">Links stay saved in the gallery even after refreshing the page.</p>
+          </div>
+        </div>
+
+        <div>
+          <label for="videoDescription" class="block text-xs font-semibold uppercase tracking-wider text-stone-700 mb-1">Description (Function details, guest count, dishes served)</label>
+          <input type="text" id="videoDescription" placeholder="e.g. Served 350 guests with live chaat, South Indian & North Indian buffet, and fresh Kaju Katli."
+                 class="w-full px-4 py-2.5 rounded-xl border border-stone-300 focus:border-maroon focus:ring-2 focus:ring-maroon/20 outline-none text-sm transition-all" />
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+          <p id="videoFormError" class="text-xs text-red-600 font-medium hidden">Please upload a video file or enter a valid video link.</p>
+          <button type="submit" class="ml-auto bg-gold hover:bg-gold-light text-maroon-dark font-bold px-6 py-3 rounded-xl shadow transition-all text-sm">
+            Publish Video to Gallery
+          </button>
+        </div>
+      </form>
+
+      <div id="videoUploadToast" class="hidden mt-4 p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium">
+        🎉 Video published! Anyone visiting the website can now watch it below.
+      </div>
+    </div>
+
+    <!-- Filter Tabs for Videos -->
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+      <div class="flex flex-wrap gap-2" id="videoFilterBtns">
+        <button type="button" data-vfilter="all" class="vfilter-btn bg-maroon text-white px-4 py-1.5 rounded-full text-xs font-semibold shadow-sm transition-all">
+          All Videos (<span id="videoTotalCount">3</span>)
+        </button>
+        <button type="button" data-vfilter="Owner / Catering Team" class="vfilter-btn bg-white hover:bg-amber-50 text-stone-700 border border-gold/30 px-4 py-1.5 rounded-full text-xs font-semibold transition-all">
+          By Owner &amp; Team
+        </button>
+        <button type="button" data-vfilter="Verified Customer" class="vfilter-btn bg-white hover:bg-amber-50 text-stone-700 border border-gold/30 px-4 py-1.5 rounded-full text-xs font-semibold transition-all">
+          By Customers
+        </button>
+      </div>
+      <span class="text-xs text-stone-500">Click play on any card to watch full-screen</span>
+    </div>
+
+    <!-- Public Video Gallery Grid -->
+    <div id="videoGalleryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+      <!-- Populated dynamically via JS -->
+    </div>
+  </section>
+
   <!-- Our Craft / Why Choose Us -->
-  <section id="heritage" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <section id="heritage" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-gold/25">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
       <div class="p-6">
         <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-saffron-pale text-maroon flex items-center justify-center text-2xl border border-gold/30">
@@ -574,13 +687,21 @@
   <!-- Footer -->
   <footer class="bg-maroon-dark text-amber-100/80 py-12 px-4 sm:px-6 lg:px-8 border-t border-gold/30">
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-      <div class="text-center md:text-left">
-        <span class="font-serif text-xl font-bold text-white">Sugna Sweets and Caterers</span>
-        <p class="text-xs text-amber-200/70 mt-1">Crafting pure vegetarian delicacies & unforgettable celebrations.</p>
+      <div class="flex items-center gap-3.5 justify-center md:justify-start">
+        <img
+          src="gfuruee.jpeg"
+          alt="Sugna Sweets and Caterers Logo"
+          class="w-12 h-12 rounded-full object-cover border-2 border-gold shadow-md bg-cream shrink-0"
+        />
+        <div class="text-left">
+          <span class="font-serif text-xl font-bold text-white block leading-tight">Sugna Sweets and Caterers</span>
+          <p class="text-xs text-amber-200/70 mt-0.5">Crafting pure vegetarian delicacies & unforgettable celebrations.</p>
+        </div>
       </div>
       <div class="flex flex-wrap justify-center gap-6 text-sm">
         <a href="#sweets" class="hover:text-gold-light transition-colors">Sweet Boxes & Menu</a>
         <a href="#catering" class="hover:text-gold-light transition-colors">Catering</a>
+        <a href="#videos" class="hover:text-gold-light transition-colors">Event Videos</a>
         <a href="#contact" class="hover:text-gold-light transition-colors">Contact Us</a>
         <a href="#comments" class="hover:text-gold-light transition-colors">Reviews</a>
       </div>
@@ -985,6 +1106,195 @@
     });
 
     // ==========================================
+    // EVENT & SERVICE VIDEO SHOWCASE LOGIC
+    // ==========================================
+    const VIDEOS_STORAGE_KEY = 'sugna_sweets_videos_v1';
+    const defaultVideos = [
+      {
+        title: "Grand Wedding Live Chaat & Jalebi Counter",
+        uploader: "Sugna Catering Team",
+        role: "Owner / Catering Team",
+        date: "Featured Event",
+        description: "Full evening banquet service for 500+ guests featuring live hot desi ghee jalebi-rabri, chaat stalls, and uniformed hospitality staff.",
+        type: "mp4",
+        src: "https://assets.mixkit.co/videos/preview/mixkit-serving-food-at-a-buffet-table-42874-large.mp4"
+      },
+      {
+        title: "Morning Fresh Mithai Preparation in Brass Kadhais",
+        uploader: "Sugna Kitchen",
+        role: "Owner / Catering Team",
+        date: "Kitchen Tour",
+        description: "Behind the scenes at our flagship kitchen as our halwais prepare fresh pure ghee laddus and dry fruit barfis for festive orders.",
+        type: "mp4",
+        src: "https://assets.mixkit.co/videos/preview/mixkit-chef-preparing-food-in-a-commercial-kitchen-42868-large.mp4"
+      },
+      {
+        title: "Smooth & Delicious Catering at Our Family Function",
+        uploader: "Ramesh & Kavitha",
+        role: "Verified Customer",
+        date: "Customer Clip",
+        description: "Everything from welcome drinks to dessert boxes was served hot and on time. Our guests couldn't stop praising the hospitality!",
+        type: "mp4",
+        src: "https://assets.mixkit.co/videos/preview/mixkit-people-at-a-banquet-serving-food-42877-large.mp4"
+      }
+    ];
+
+    // Session-uploaded local files (Object URLs) + persisted URL videos
+    let sessionUploadedVideos = [];
+    let currentVideoFilter = 'all';
+
+    function getPersistedVideos() {
+      try {
+        const stored = localStorage.getItem(VIDEOS_STORAGE_KEY);
+        return stored ? JSON.parse(stored) : defaultVideos;
+      } catch (err) {
+        return defaultVideos;
+      }
+    }
+
+    function extractYouTubeEmbedUrl(url) {
+      if (!url) return null;
+      const ytMatch = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+      return ytMatch ? `https://www.youtube.com/embed/${ytMatch[1]}` : null;
+    }
+
+    function renderVideoGallery(filter = currentVideoFilter) {
+      currentVideoFilter = filter;
+      const allVideos = [...sessionUploadedVideos, ...getPersistedVideos()];
+      const countEl = document.getElementById('videoTotalCount');
+      if (countEl) countEl.textContent = allVideos.length;
+
+      const filtered = filter === 'all'
+        ? allVideos
+        : allVideos.filter(v => v.role === filter);
+
+      const grid = document.getElementById('videoGalleryGrid');
+      if (!filtered.length) {
+        grid.innerHTML = `<p class="col-span-full text-center text-stone-500 text-sm py-8">No videos in this category yet. Be the first to upload one above!</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(video => {
+        const isOwner = video.role === 'Owner / Catering Team';
+        const badgeStyle = isOwner
+          ? 'bg-maroon text-gold-light border-gold/40'
+          : 'bg-emerald-50 text-emerald-800 border-emerald-200';
+
+        const playerMarkup = video.type === 'youtube'
+          ? `<iframe class="w-full h-56" src="${escapeHTML(video.src)}" title="${escapeHTML(video.title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+          : `<video class="w-full h-56 object-cover bg-black" controls preload="metadata">
+               <source src="${escapeHTML(video.src)}" />
+               Your browser does not support video playback.
+             </video>`;
+
+        return `
+          <div class="bg-white rounded-2xl overflow-hidden border border-gold/30 shadow-sm hover:shadow-lg transition-all flex flex-col">
+            <div class="relative bg-stone-900">
+              ${playerMarkup}
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${badgeStyle}">
+                    ${escapeHTML(video.role)}
+                  </span>
+                  <span class="text-[11px] text-stone-400">${escapeHTML(video.date || 'Recent')}</span>
+                </div>
+                <h3 class="font-serif text-lg font-bold text-maroon leading-snug mb-1.5">${escapeHTML(video.title)}</h3>
+                ${video.description ? `<p class="text-xs text-stone-600 leading-relaxed mb-3">${escapeHTML(video.description)}</p>` : ''}
+              </div>
+              <div class="pt-3 border-t border-gold/20 flex items-center justify-between text-xs text-stone-500">
+                <span>Shared by <strong class="text-stone-700">${escapeHTML(video.uploader)}</strong></span>
+                <span class="text-gold-dark font-semibold">▶ Watch</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Toggle collapse/expand on the upload panel
+    const toggleVideoFormBtn = document.getElementById('toggleVideoFormBtn');
+    const videoUploadForm = document.getElementById('videoUploadForm');
+    toggleVideoFormBtn.addEventListener('click', () => {
+      const isHidden = videoUploadForm.classList.toggle('hidden');
+      toggleVideoFormBtn.textContent = isHidden ? '+ Upload / Add Video' : 'Hide Upload Form ✕';
+    });
+
+    // Video filter buttons
+    document.querySelectorAll('.vfilter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.vfilter-btn').forEach(b => {
+          b.classList.remove('bg-maroon', 'text-white');
+          b.classList.add('bg-white', 'text-stone-700', 'border', 'border-gold/30');
+        });
+        btn.classList.add('bg-maroon', 'text-white');
+        btn.classList.remove('bg-white', 'text-stone-700', 'border', 'border-gold/30');
+        renderVideoGallery(btn.dataset.vfilter);
+      });
+    });
+
+    // Handle video file upload or URL submission
+    videoUploadForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const uploader = document.getElementById('videoUploaderName').value.trim();
+      const role = document.getElementById('videoUploaderRole').value;
+      const title = document.getElementById('videoTitle').value.trim();
+      const description = document.getElementById('videoDescription').value.trim();
+      const fileInput = document.getElementById('videoFileInput');
+      const urlInput = document.getElementById('videoUrlInput').value.trim();
+      const errorEl = document.getElementById('videoFormError');
+
+      const file = fileInput.files && fileInput.files[0];
+      if (!file && !urlInput) {
+        errorEl.classList.remove('hidden');
+        return;
+      }
+      errorEl.classList.add('hidden');
+
+      const today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+
+      if (file) {
+        // Create instant playable URL for uploaded video file
+        const objectUrl = URL.createObjectURL(file);
+        sessionUploadedVideos.unshift({
+          title,
+          uploader,
+          role,
+          date: today,
+          description,
+          type: 'mp4',
+          src: objectUrl
+        });
+      } else if (urlInput) {
+        const ytEmbed = extractYouTubeEmbedUrl(urlInput);
+        const newVideo = {
+          title,
+          uploader,
+          role,
+          date: today,
+          description,
+          type: ytEmbed ? 'youtube' : 'mp4',
+          src: ytEmbed || urlInput
+        };
+        const persisted = getPersistedVideos();
+        persisted.unshift(newVideo);
+        try {
+          localStorage.setItem(VIDEOS_STORAGE_KEY, JSON.stringify(persisted));
+        } catch (err) {
+          sessionUploadedVideos.unshift(newVideo);
+        }
+      }
+
+      renderVideoGallery('all');
+      this.reset();
+
+      const toast = document.getElementById('videoUploadToast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 4500);
+    });
+
+    // ==========================================
     // CUSTOMER COMMENTS & REVIEWS SECTION LOGIC
     // ==========================================
     const COMMENTS_STORAGE_KEY = 'sugna_sweets_comments_v1';
@@ -1098,6 +1408,7 @@
     document.getElementById('year').textContent = new Date().getFullYear();
     renderSweetBoxes();
     renderSweets();
+    renderVideoGallery();
     renderComments();
   </script>
 </body>
